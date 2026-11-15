@@ -1,0 +1,9 @@
+.assetsignore
+.dev.vars*
+.DS_Store
+.env*
+.git
+.gitignore
+.wrangler
+/wrangler.jsonc
+node_modules
