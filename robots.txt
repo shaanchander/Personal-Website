@@ -1,4 +1,4 @@
-# robots.txt — search engines and AI agents are welcome here.
+# robots.txt - search engines and AI agents are welcome here.
 # Every page also has a plain-markdown mirror (see /llms.txt).
 
 User-agent: *

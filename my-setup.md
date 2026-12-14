@@ -1,8 +1,8 @@
-# My Setup — Shaan Chander
+# My Setup - Shaan Chander
 
 > Computers, home server, and network.
 
-Plain-markdown mirror of <https://shaanchander.ca/my-setup.html> for AI agents and other machines.
+Plain-markdown mirror of <https://shaanchander.ca/my-setup> for AI agents and other machines.
 
 ## Home Server
 
@@ -12,12 +12,12 @@ Plain-markdown mirror of <https://shaanchander.ca/my-setup.html> for AI agents a
 | CPU | AMD Ryzen 9 5950X, 16 cores |
 | Motherboard | ASUS ROG Crosshair VIII Dark Hero |
 | GPU | NVIDIA GeForce RTX 3090 |
-| Memory | 64GB DDR4-3600 (2 × 32 GB Corsair CMH64GX4M2D3600C18) |
+| Memory | 64GB DDR4-3600 (2 x 32 GB Corsair CMH64GX4M2D3600C18) |
 | Cooling | Noctua NH-U12A |
 | Chassis | Rosewill RSV-R4200U 4U rackmount |
 | UPS | APC BR1500MS2 |
 | KVM | [DIY PiKVM v2](https://docs.pikvm.org/v2/) |
-| Storage | 4 × 16 TB and 4 × 20 TB WD Red Pro array; 2 TB WD Red SN700 write cache; 2 TB Samsung 980 PRO for VMs and Docker |
+| Storage | 4 x 16 TB and 4 x 20 TB WD Red Pro array; 2 TB WD Red SN700 write cache; 2 TB Samsung 980 PRO for VMs and Docker |
 
 How I use it:
 
@@ -33,7 +33,7 @@ How I use it:
 | Gateway and controller | Ubiquiti Dream Machine Special Edition (UDM-SE) |
 | Switch | Ubiquiti UniFi Switch EnterpriseXG 24 (24x 10GbE) |
 | Server connection | 2.5 GbE + 1 GbE active-backup |
-| Wi-Fi | 3 × Ubiquiti UniFi U6 Mesh access points |
+| Wi-Fi | 3 x Ubiquiti UniFi U6 Mesh access points |
 
 ## Personal Machine
 

@@ -1,18 +1,18 @@
 # Shaan Chander
 
-> Personal website of Shaan Chander — a Computer Science student at Carleton University (Cybersecurity stream) and software developer. I build practical software, AI agents, and developer tools, and I'm currently a Software Developer Co-op at Solace. The site covers my profile (education, experience, projects, skills), my home-lab setup, and my blog about software engineering and AI.
+> Personal website of Shaan Chander - a Computer Science student at Carleton University (Cybersecurity stream) and software developer. I build practical software, AI agents, and developer tools, and I'm currently a Software Developer Co-op at Solace. The site covers my profile (education, experience, projects, skills), my home-lab setup, and my blog about software engineering and AI.
 
 Every page also has a plain-markdown mirror for agents, linked below and declared in each page's HTML via `<link rel="alternate" type="text/markdown">`.
 
 ## Pages
 
 - [Profile](https://shaanchander.ca/): education, experience, projects, skills, and contact info. Markdown: [index.md](https://shaanchander.ca/index.md)
-- [Blog](https://shaanchander.ca/blog.html): posts on software engineering, AI, and career. Markdown: [blog.md](https://shaanchander.ca/blog.md)
-- [My Setup](https://shaanchander.ca/my-setup.html): home server (Unraid, Ryzen 9 5950X, RTX 3090), Ubiquiti network, and daily laptop. Markdown: [my-setup.md](https://shaanchander.ca/my-setup.md)
+- [Blog](https://shaanchander.ca/blog): posts on software engineering, AI, and career. Markdown: [blog.md](https://shaanchander.ca/blog.md)
+- [My Setup](https://shaanchander.ca/my-setup): home server (Unraid, Ryzen 9 5950X, RTX 3090), Ubiquiti network, and daily laptop. Markdown: [my-setup.md](https://shaanchander.ca/my-setup.md)
 
 ## Blog posts
 
-- [Finding Gratification in Modern Agentic Software Engineering](https://shaanchander.ca/blog/finding-gratification-in-modern-agentic-software-engineering.html) (2026-11-15; tags: ai, career): what makes software engineering gratifying for casual programmers, students, and established industry engineers — and how agentic AI is shifting each answer. Markdown: [finding-gratification-in-modern-agentic-software-engineering.md](https://shaanchander.ca/blog/finding-gratification-in-modern-agentic-software-engineering.md)
+- [Finding Gratification in Modern Agentic Software Engineering](https://shaanchander.ca/blog/finding-gratification-in-modern-agentic-software-engineering) (2026-11-15; tags: ai, career): what makes software engineering gratifying for casual programmers, students, and established industry engineers - and how agentic AI is shifting each answer. Markdown: [finding-gratification-in-modern-agentic-software-engineering.md](https://shaanchander.ca/blog/finding-gratification-in-modern-agentic-software-engineering.md)
 
 ## Optional
 

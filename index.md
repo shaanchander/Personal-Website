@@ -10,17 +10,17 @@ Plain-markdown mirror of <https://shaanchander.ca/> for AI agents and other mach
 
 ## Education
 
-**Honours Bachelor of Computer Science (Cybersecurity Stream)** — Carleton University, Ottawa, ON
-September 2024 – December 2028 · GPA: 3.99
+**Honours Bachelor of Computer Science (Cybersecurity Stream)** - Carleton University, Ottawa, ON
+September 2024 - December 2028 - GPA: 3.99
 
 - Awards: Dean's Honour List, Entrance Scholarship ($12,000), and Bachelor of Computer Science Entrance Award ($1,500)
 - Relevant courses: Object-Oriented Programming, Abstract Data Structures and Algorithms, Systems Programming, Software Engineering, Discrete Structures II, Databases, Calculus II, Linear Algebra, Statistical Modeling I, Cryptography and Authentication
 
 ## Experience
 
-### Software Developer Co-op Student — Solace, Kanata, ON
+### Software Developer Co-op Student - Solace, Kanata, ON
 
-September 2026 – Present
+September 2026 - Present
 
 Developing internal tooling to benchmark LLM performance and automate vulnerability remediation.
 
@@ -28,9 +28,9 @@ Developing internal tooling to benchmark LLM performance and automate vulnerabil
 - **Architected and prototyped** a new (currently unreleased) customer product from scratch
 - **50% faster** production vulnerability remediation by launching an agentic automation that autonomously fixes vulnerabilities and opens verified pull requests
 
-### Agentic Automation Intern — Fidus Systems, Kanata, ON
+### Agentic Automation Intern - Fidus Systems, Kanata, ON
 
-June 2026 – September 2026
+June 2026 - September 2026
 
 Built and deployed production AI agent systems to automate business workflows across the company.
 
@@ -38,9 +38,9 @@ Built and deployed production AI agent systems to automate business workflows ac
 - **90%+** reduction in agent token usage through improved context management, subagent usage, and prompting
 - **Automated business workflows** by building production AI systems with LangGraph and Claude Code agents
 
-### Cybersecurity Intern — Fidus Systems, Kanata, ON
+### Cybersecurity Intern - Fidus Systems, Kanata, ON
 
-May 2025 – August 2025
+May 2025 - August 2025
 
 Focused on practical cybersecurity improvements across awareness, detection, and access governance.
 
@@ -48,9 +48,9 @@ Focused on practical cybersecurity improvements across awareness, detection, and
 - **60%** faster intrusion detection by deploying and tuning an OpenCanary honeypot
 - **100+** weekly visitors onboarded through a digital guest access workflow aligned with security policy
 
-### Co-op Student — Fidus Systems, Kanata, ON
+### Co-op Student - Fidus Systems, Kanata, ON
 
-February 2023 – June 2023
+February 2023 - June 2023
 
 Supported critical infrastructure reliability and operations workflows for internal IT teams.
 
@@ -60,12 +60,12 @@ Supported critical infrastructure reliability and operations workflows for inter
 
 ## Projects
 
-- **University Course Search MCP Server** (Python, FastMCP, MCP) — MCP server allowing LLM querying of Carleton University course data and degree requirements, with professor lookup via RateMyProfessors. <https://github.com/shaanchander/Carleton-Courses-MCP>
-- **Handwritten Digit Classifier** (Python, PyTorch, JavaScript, HTML/CSS) — handwritten-digit classifier implemented in PyTorch (CNN and FCNN) with 99% accuracy; web demo loads the ONNX models and runs digit recognition client-side. Demo: <https://digits.shaanchander.ca> · Code: <https://github.com/shaanchander/Handwritten-Digit-Classifier>
-- **Motorized Blinds REST API** (Go, REST APIs, Docker) — REST API for programmatic motorized blind control that translates shade position, tilt, and velocity requests into proprietary hex protocol packets and relays them to the device hub. <https://github.com/shaanchander/Hunter-Douglas-Powerview-3-REST-API>
-- **Media DRM Security Analysis** (Cryptography, Network Sniffing, Python; private) — security research project on DRM-protected OTT applications using Frida, encrypted traffic analysis, and custom Python tooling to examine key exchange behavior and validate weaknesses in authentication and content-protection flows
-- **NHL Insider Tracker** (Python, REST APIs, Webhooks, YAML, Regex, Cron) — real-time automation tool that monitors NHL insider updates and sends structured alerts through Discord webhooks. <https://github.com/shaanchander/NHL-Insider-Tracker>
-- **Ottawa Rec Booking** (Python, Selenium, REST APIs; private) — automation tool that registers users for selected City of Ottawa recreation activities
+- **University Course Search MCP Server** (Python, FastMCP, MCP) - MCP server allowing LLM querying of Carleton University course data and degree requirements, with professor lookup via RateMyProfessors. <https://github.com/shaanchander/Carleton-Courses-MCP>
+- **Handwritten Digit Classifier** (Python, PyTorch, JavaScript, HTML/CSS) - handwritten-digit classifier implemented in PyTorch (CNN and FCNN) with 99% accuracy; web demo loads the ONNX models and runs digit recognition client-side. Demo: <https://digits.shaanchander.ca> - Code: <https://github.com/shaanchander/Handwritten-Digit-Classifier>
+- **Motorized Blinds REST API** (Go, REST APIs, Docker) - REST API for programmatic motorized blind control that translates shade position, tilt, and velocity requests into proprietary hex protocol packets and relays them to the device hub. <https://github.com/shaanchander/Hunter-Douglas-Powerview-3-REST-API>
+- **Media DRM Security Analysis** (Cryptography, Network Sniffing, Python; private) - security research project on DRM-protected OTT applications using Frida, encrypted traffic analysis, and custom Python tooling to examine key exchange behavior and validate weaknesses in authentication and content-protection flows
+- **NHL Insider Tracker** (Python, REST APIs, Webhooks, YAML, Regex, Cron) - real-time automation tool that monitors NHL insider updates and sends structured alerts through Discord webhooks. <https://github.com/shaanchander/NHL-Insider-Tracker>
+- **Ottawa Rec Booking** (Python, Selenium, REST APIs; private) - automation tool that registers users for selected City of Ottawa recreation activities
 
 ## Skills
 

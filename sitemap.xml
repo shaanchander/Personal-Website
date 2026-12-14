@@ -7,19 +7,19 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://shaanchander.ca/blog.html</loc>
+    <loc>https://shaanchander.ca/blog</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://shaanchander.ca/blog/finding-gratification-in-modern-agentic-software-engineering.html</loc>
+    <loc>https://shaanchander.ca/blog/finding-gratification-in-modern-agentic-software-engineering</loc>
     <lastmod>2026-11-15</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://shaanchander.ca/my-setup.html</loc>
+    <loc>https://shaanchander.ca/my-setup</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>

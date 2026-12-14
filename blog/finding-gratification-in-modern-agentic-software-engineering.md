@@ -2,7 +2,7 @@
 
 > What about software engineering makes it gratifying, and how that answer is shifting with agentic AI.
 
-Plain-markdown mirror of <https://shaanchander.ca/blog/finding-gratification-in-modern-agentic-software-engineering.html> for AI agents and other machines.
+Plain-markdown mirror of <https://shaanchander.ca/blog/finding-gratification-in-modern-agentic-software-engineering> for AI agents and other machines.
 
 - Author: Shaan Chander (<https://shaanchander.ca/>)
 - Published: November 15, 2026
