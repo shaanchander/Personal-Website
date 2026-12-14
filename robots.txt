@@ -1,0 +1,8 @@
+# robots.txt — search engines and AI agents are welcome here.
+# Every page also has a plain-markdown mirror (see /llms.txt).
+
+User-agent: *
+Allow: /
+Disallow: /mockups/
+
+Sitemap: https://shaanchander.ca/sitemap.xml

@@ -1,48 +1,57 @@
+/* Theme toggle (corner button, id="themeBtn").
+   The initial theme is applied by a tiny inline script in each page's
+   <head> (before first paint, no flash); this file wires up the button,
+   persists the manual choice in localStorage, and follows the OS
+   colour scheme while no manual choice is stored. */
 (function () {
   var root = document.documentElement;
-  var toggle = document.getElementById("theme-toggle");
-  if (!toggle) {
-    return;
-  }
-
+  var STORAGE_KEY = "theme";
+  var btn = document.getElementById("themeBtn");
   var mediaQuery = window.matchMedia("(prefers-color-scheme: dark)");
-  var manualTheme = null;
 
-  function getSystemTheme() {
-    return mediaQuery.matches ? "dark" : "light";
+  function storedTheme() {
+    try {
+      var value = localStorage.getItem(STORAGE_KEY);
+      return value === "dark" || value === "light" ? value : null;
+    } catch (e) {
+      return null;
+    }
   }
 
-  function getEffectiveTheme() {
-    return manualTheme || getSystemTheme();
-  }
-
-  function setToggleA11y(theme) {
-    var nextTheme = theme === "dark" ? "light" : "dark";
-    toggle.setAttribute("aria-pressed", theme === "dark" ? "true" : "false");
-    toggle.setAttribute("aria-label", "Switch to " + nextTheme + " mode");
-    toggle.setAttribute("title", "Switch to " + nextTheme + " mode");
+  function currentTheme() {
+    return root.getAttribute("data-theme") === "dark" ? "dark" : "light";
   }
 
   function applyTheme(theme) {
     root.setAttribute("data-theme", theme);
-    setToggleA11y(theme);
-  }
-
-  applyTheme(getEffectiveTheme());
-
-  toggle.addEventListener("click", function () {
-    var current = getEffectiveTheme();
-    var system = getSystemTheme();
-    var next = current === "dark" ? "light" : "dark";
-    manualTheme = next === system ? null : next;
-    applyTheme(next);
-  });
-
-  function syncWithSystemTheme() {
-    if (manualTheme) {
+    if (!btn) {
       return;
     }
-    applyTheme(getSystemTheme());
+    var next = theme === "dark" ? "light" : "dark";
+    btn.setAttribute("aria-pressed", theme === "dark" ? "true" : "false");
+    btn.setAttribute("aria-label", "Switch to " + next + " mode");
+    btn.setAttribute("title", "Switch to " + next + " mode");
+  }
+
+  applyTheme(currentTheme());
+
+  if (btn) {
+    btn.addEventListener("click", function () {
+      var next = currentTheme() === "dark" ? "light" : "dark";
+      applyTheme(next);
+      try {
+        localStorage.setItem(STORAGE_KEY, next);
+      } catch (e) {
+        /* private mode etc. — theme still applies for this page load */
+      }
+    });
+  }
+
+  function syncWithSystemTheme() {
+    if (storedTheme()) {
+      return;
+    }
+    applyTheme(mediaQuery.matches ? "dark" : "light");
   }
 
   if (typeof mediaQuery.addEventListener === "function") {

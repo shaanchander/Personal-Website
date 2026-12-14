@@ -1,255 +1,263 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="light" class="condensed">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="What about software engineering makes it gratifying, and how that answer is shifting with agentic AI."
-    />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>
       Finding Gratification in Modern Agentic Software Engineering
       | Shaan Chander
     </title>
+    <meta
+      name="description"
+      content="What about software engineering makes it gratifying, and how that answer is shifting with agentic AI."
+    />
+    <link
+      rel="canonical"
+      href="https://shaanchander.ca/blog/finding-gratification-in-modern-agentic-software-engineering.html"
+    />
+    <meta name="theme-color" content="#fafafa" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0c0c0e" media="(prefers-color-scheme: dark)" />
+
+    <!-- Open Graph / social -->
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Shaan Chander" />
+    <meta property="og:title" content="Finding Gratification in Modern Agentic Software Engineering" />
+    <meta
+      property="og:description"
+      content="What about software engineering makes it gratifying, and how that answer is shifting with agentic AI."
+    />
+    <meta
+      property="og:url"
+      content="https://shaanchander.ca/blog/finding-gratification-in-modern-agentic-software-engineering.html"
+    />
+    <meta property="og:image" content="https://shaanchander.ca/assets/profile.jpg" />
+    <meta property="article:published_time" content="2026-11-15" />
+    <meta property="article:author" content="Shaan Chander" />
+    <meta property="article:tag" content="ai" />
+    <meta property="article:tag" content="career" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Finding Gratification in Modern Agentic Software Engineering" />
+    <meta
+      name="twitter:description"
+      content="What about software engineering makes it gratifying, and how that answer is shifting with agentic AI."
+    />
+    <meta name="twitter:image" content="https://shaanchander.ca/assets/profile.jpg" />
+
+    <!-- Machine-readable mirrors -->
+    <link
+      rel="alternate"
+      type="text/markdown"
+      href="https://shaanchander.ca/blog/finding-gratification-in-modern-agentic-software-engineering.md"
+      title="Markdown version for AI agents"
+    />
+    <link rel="sitemap" type="application/xml" href="https://shaanchander.ca/sitemap.xml" />
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@400..700&family=Geist+Mono:wght@400;500&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="../styles.css" />
+
+    <!-- Apply the stored/OS theme before first paint (no flash) -->
+    <script>
+      (function () {
+        var theme = null;
+        try {
+          var stored = localStorage.getItem("theme");
+          if (stored === "dark" || stored === "light") theme = stored;
+        } catch (e) {}
+        if (!theme) {
+          theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        }
+        document.documentElement.setAttribute("data-theme", theme);
+      })();
+    </script>
+
+    <!-- Structured data for search engines and AI agents -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Finding Gratification in Modern Agentic Software Engineering",
+        "name": "Finding Gratification in Modern Agentic Software Engineering",
+        "description": "What about software engineering makes it gratifying, and how that answer is shifting with agentic AI.",
+        "datePublished": "2026-11-15",
+        "dateModified": "2026-11-15",
+        "keywords": "ai, career",
+        "articleSection": "ai, career",
+        "inLanguage": "en",
+        "author": {
+          "@type": "Person",
+          "name": "Shaan Chander",
+          "url": "https://shaanchander.ca/"
+        },
+        "publisher": {
+          "@type": "Person",
+          "name": "Shaan Chander",
+          "url": "https://shaanchander.ca/"
+        },
+        "isPartOf": {
+          "@type": "Blog",
+          "name": "Shaan Chander — Blog",
+          "url": "https://shaanchander.ca/blog.html"
+        },
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://shaanchander.ca/blog/finding-gratification-in-modern-agentic-software-engineering.html"
+        },
+        "image": "https://shaanchander.ca/assets/profile.jpg",
+        "url": "https://shaanchander.ca/blog/finding-gratification-in-modern-agentic-software-engineering.html"
+      }
+    </script>
   </head>
   <body>
-    <nav class="site-nav" aria-label="Primary navigation">
-      <div class="nav-inner">
-        <div class="nav-links">
-          <a href="../index.html">Profile</a>
-          <div class="nav-section-links">
-            <a href="../index.html#education">Education</a>
-            <a href="../index.html#experience">Experience</a>
-            <a href="../index.html#projects">Projects</a>
-            <a href="../index.html#skills">Skills</a>
-            <a href="../index.html#find-me">Contact</a>
+    <main>
+      <div class="wrap">
+        <header class="page-head">
+          <a class="page-back" href="../blog.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg> All posts</a>
+          <h1 class="page-title">Finding Gratification in Modern Agentic Software Engineering</h1>
+          <p class="post-meta">
+            <time datetime="2026-11-15">November 15, 2026</time>
+            <span aria-hidden="true">·</span>
+            <span>ai, career</span>
+          </p>
+        </header>
+        <div class="page-body">
+          <div class="prose">
+            <p>
+              What about Software Engineering makes it gratifying and
+              rewarding?
+            </p>
+            <p>
+              This isn't a rhetorical question; this is something I've been
+              wondering about for a couple of years now. I've personally asked
+              this question to lots of different people, from hobby coders to
+              students to established professionals, and heard a wide variety
+              of answers. Furthermore, as the capabilities of agentic AI have
+              grown over the past few years, things have changed quite a bit.
+            </p>
+            <h2>Casual Programmers</h2>
+            <p>
+              For casual programmers, I've found that software engineering is
+              usually just the means to an outcome. They might have something
+              in their life they want to automate, maybe they want a little
+              custom app to help them organize their time, or maybe they just
+              want a simple personal website to help further their online
+              presence. The main differentiator for this group is that
+              <strong>the design and coding process isn't what they're
+              after</strong>, it's the final product. If they could skip right
+              to the end and have a functional system, they would. The systems
+              they produce are often low stakes and usually just for themselves
+              or a small group of people.
+            </p>
+            <p>
+              This group is one that I believe is getting the most unlocked by
+              the explosion in the capabilities of AI. Instead of needing to
+              take months and months to learn a skill they might only use a
+              few times, they get to step back from the implementation and
+              architecture details and just focus on what they want.
+            </p>
+            <p>
+              More and more casual users are able to experience the joy and
+              productivity gains of building software that solves a problem in
+              their life, something that was previously limited to those of us
+              with the technical skills to do so. I think that's a beautiful
+              thing. More and more people are able to harness the power of
+              computers and code to build things.
+            </p>
+            <p>
+              (This group's lack of software engineering experience and heavy
+              use of AI for coding led them to be colloquially known as
+              "vibecoders".)
+            </p>
+            <h2>Students</h2>
+            <p>
+              The second group I've talked to is students. Of course, as a
+              student myself, this is the main group I've heard from.
+            </p>
+            <p>
+              These answers seemed to vary a lot more. Some students enjoyed
+              the implementation the most (that is, the actual process of
+              writing code), others preferred the architecture and systems
+              design side, others the problem-solving and debugging, etc. The
+              two types of preferences I heard the most were those who
+              preferred lower-level work (i.e., writing the code), and those
+              who preferred the higher-level work (i.e., architecture and
+              systems design), the former being particularly impacted by the
+              rise of generative AI.
+            </p>
+            <p>
+              With the current capabilities of LLMs being able to quickly
+              generate and verify code, less and less of the time of the
+              modern software engineer (SWE) is spent in their IDE actually
+              writing code. For a lot of students, the part of the process
+              that they enjoyed the most is being taken from them. I've heard
+              (anecdotally) of an increasing group of people who are either
+              switching out of CS/SWE or not pursuing the field altogether.
+            </p>
+            <p>
+              As the quality and scope of projects that LLMs can do continue to
+              increase, it seems like those who came into programming craving
+              the coding aspect will need to find something else in the process
+              that drives them, or turn to another field altogether (that's not
+              to say that AI's impacts are exclusively being felt in software).
+            </p>
+            <h2>Established Software Engineers in Industry</h2>
+            <p>
+              Every single SWE that I've talked to in the past 12 months has
+              had the same message: "I'm hand-coding less than ever before and
+              shipping more than ever".
+            </p>
+            <p>
+              Some even go as far as saying they haven't hand-coded in months.
+            </p>
+            <p>
+              In the industry, engineers are being pushed to leverage AI more
+              and more to help push metrics to new highs and to increase
+              shareholder value. The way SWEs build has changed and will need
+              to continue to change to better leverage AI to build more,
+              faster, and better. Those who don't adopt AI are being discarded,
+              while those embracing it are reaping the benefits.
+            </p>
+            <p>
+              For these SWEs in industry, you must either embrace the new
+              agentic way of building or find a new career. If you don't find
+              fulfillment in coding and working with AI (or don't get paid
+              enough to overcome that), tough luck.
+            </p>
+            <h2>Conclusion</h2>
+            <p>
+              In my opinion, the code and the specific implementation details
+              themselves are slowly being abstracted away. As the capabilities
+              of AI continue to explode, how will this continue to change? Will
+              reading the code diff become a relic of the past? Will
+              implementation architecture be abstracted away? Will UX be as
+              well? Will humans just be the creative, idea generators with AI
+              doing the rest?
+            </p>
+            <p>
+              Maybe not, but AI is progressing quickly and only continuing to
+              accelerate. All I feel comfortable speaking to is the present.
+              Even 12 months ago, I couldn't have predicted how things are
+              today, so I can't even imagine what another year will bring. This
+              field isn't the same one people went into a couple of years ago.
+              What will another few years bring?
+            </p>
+            <p>
+              Regardless, it's clear that programming has profoundly changed
+              already, and will continue to evolve as the progress of AI
+              accelerates. As things evolve, what motivates SWEs and
+              soon-to-be ones will have to continue to change as their very
+              field goes through a revolution like nothing we've seen before.
+            </p>
           </div>
-          <a href="../my-setup.html">My Setup</a>
-          <a class="nav-blog" href="../blog.html" aria-current="page">Blog</a>
-        </div>
-        <div class="nav-actions">
-          <div class="social-icons" aria-label="Social links">
-            <a
-              class="icon-link"
-              href="https://github.com/shaanchander"
-              aria-label="GitHub"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
-                <path
-                  d="M8 0C3.58 0 0 3.58 0 8a8.01 8.01 0 0 0 5.47 7.59c.4.07.55-.17.55-.38v-1.34c-2.01.44-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52 0-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.58.82-2.13-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.48 7.48 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.55.82 1.26.82 2.13 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"
-                ></path>
-              </svg>
-            </a>
-            <a
-              class="icon-link"
-              href="https://linkedin.com/in/shaanchander"
-              aria-label="LinkedIn"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
-                <path
-                  d="M0 1.15C0 .51.53 0 1.18 0h13.64C15.47 0 16 .51 16 1.15v13.7c0 .64-.53 1.15-1.18 1.15H1.18C.53 16 0 15.49 0 14.85V1.15Zm4.75 13.22V6.17H2.02v8.2h2.73ZM3.39 5.05c.95 0 1.54-.63 1.54-1.42-.02-.8-.6-1.42-1.53-1.42-.93 0-1.54.63-1.54 1.42 0 .79.59 1.42 1.51 1.42h.02Zm5.58 9.32v-4.58c0-.24.02-.47.09-.64.19-.47.62-.95 1.35-.95.95 0 1.34.72 1.34 1.78v4.39h2.73v-4.7c0-2.52-1.34-3.69-3.13-3.69-1.44 0-2.07.8-2.43 1.36h.02V6.17H6.21c.04.76 0 8.2 0 8.2h2.76Z"
-                ></path>
-              </svg>
-            </a>
-          </div>
-
-          <span class="nav-action-divider" aria-hidden="true"></span>
-
-          <button
-            class="theme-toggle"
-            id="theme-toggle"
-            type="button"
-            aria-label="Switch to dark mode"
-            aria-pressed="false"
-          >
-            <svg
-              class="theme-icon theme-moon"
-              viewBox="0 0 24 24"
-              aria-hidden="true"
-              focusable="false"
-            >
-              <path
-                d="M20 14.2A8 8 0 0 1 9.8 4a8 8 0 1 0 10.2 10.2Z"
-              ></path>
-            </svg>
-            <svg
-              class="theme-icon theme-sun"
-              viewBox="0 0 24 24"
-              aria-hidden="true"
-              focusable="false"
-            >
-              <path
-                d="M12 4V2M12 22v-2M4 12H2M22 12h-2M6.3 6.3 4.9 4.9M19.1 19.1l-1.4-1.4M17.7 6.3l1.4-1.4M4.9 19.1l1.4-1.4M12 17a5 5 0 1 0 0-10 5 5 0 0 0 0 10Z"
-              ></path>
-            </svg>
-          </button>
         </div>
       </div>
-    </nav>
-    <main>
-      <article class="section post">
-        <p class="post-back"><a href="../blog.html">&larr; All posts</a></p>
-        <h1 class="post-title">
-          Finding Gratification in Modern Agentic Software Engineering
-        </h1>
-        <p class="post-meta">
-          <time datetime="2026-11-15">November 15, 2026</time>
-          <span aria-hidden="true">·</span>
-          <span>ai, career</span>
-        </p>
-        <div class="post-body">
-
-          <p>
-            What about Software Engineering makes it gratifying and
-            rewarding?
-          </p>
-          <p>
-            This isn't a rhetorical question; this is something I've been
-            wondering about for a couple of years now. I've personally
-            asked this question to lots of different people, from hobby
-            coders to students to established professionals, and heard a
-            wide variety of answers. Furthermore, as the capabilities of
-            agentic AI have grown over the past few years, things have
-            changed quite a bit.
-          </p>
-
-          <h2>Casual Programmers</h2>
-          <p>
-            For casual programmers, I've found that software engineering
-            is usually just the means to an outcome. They might have something in their life they
-            want to automate, maybe they want a little custom app to help
-            them organize their time, or maybe they just want a simple
-            personal website to help further their online presence. The main
-            differentiator for this group is that
-            <strong>the design and coding process isn't what they're
-            after</strong>, it's the final product. If they could skip right
-            to the end and have a functional system, they would. The systems
-            they produce are often low stakes and usually just for themselves
-            or a small group of people.
-          </p>
-          <p>
-            This group is one that I believe is getting the most unlocked by
-            the explosion in the capabilities of AI. Instead of needing to
-            take
-            months and months to learn a skill they might only use a few
-            times, they get to step back from the implementation and
-            architecture details and just focus on what they want.
-          </p>
-          <p>
-            More and more casual users are able to experience the joy and
-            productivity gains of building software that solves a problem
-            in their life, something
-            that was previously limited to those of us with the technical
-            skills to do so. I think that's a beautiful thing. More and more
-            people are able to harness the power of computers and code to
-            build things.
-          </p>
-          <p>
-            (This group's lack of software engineering experience and heavy
-            use of AI for coding led them to be colloquially known as
-            "vibecoders".)
-          </p>
-
-          <h2>Students</h2>
-          <p>
-            The second group I've talked to is students. Of course, as a
-            student myself, this is the main group I've heard from.
-          </p>
-          <p>
-            These answers seemed to vary a lot more. Some students enjoyed
-            the implementation the most (that is, the actual process of
-            writing code), others preferred the architecture and systems
-            design side, others the problem-solving and debugging, etc.
-            The two types of preferences I heard the most were those who
-            preferred lower-level work (i.e., writing the code), and those
-            who preferred the higher-level work (i.e., architecture and
-            systems design), the former being particularly impacted by the
-            rise of generative AI.
-          </p>
-          <p>
-            With the current capabilities of LLMs being able to quickly
-            generate and verify code, less and less of the time of the
-            modern software engineer (SWE) is spent in their IDE actually
-            writing code. For a
-            lot of students, the part of the process that they enjoyed the
-            most is being taken from them. I've heard (anecdotally) of an
-            increasing group of people who are either switching out of
-            CS/SWE or not pursuing the field altogether.
-          </p>
-          <p>
-            As the quality and scope of projects that LLMs can do continue
-            to increase, it seems like those who came into programming
-            craving the coding aspect will need to find
-            something else in the process that drives them, or turn to
-            another field altogether (that's not to say that AI's
-            impacts are exclusively being felt in software).
-          </p>
-
-          <h2>Established Software Engineers in Industry</h2>
-          <p>
-            Every single SWE that I've talked to in the past 12 months has
-            had the same message: "I'm hand-coding less than ever before
-            and shipping more than ever".
-          </p>
-          <p>
-            Some even go as far as saying they haven't hand-coded in
-            months.
-          </p>
-          <p>
-            In the industry, engineers are being pushed to leverage AI more
-            and more to help push metrics to new highs and to increase
-            shareholder value. The way SWEs build has changed and will need
-            to continue to change to better leverage AI to build more,
-            faster, and better. Those who don't adopt AI are being
-            discarded, while those embracing it are reaping the benefits.
-          </p>
-          <p>
-            For these SWEs in industry, you must either embrace the new
-            agentic way of building or find a new career. If you don't find
-            fulfillment in coding and working with AI (or don't get paid
-            enough to overcome that), tough luck.
-          </p>
-
-          <h2>Conclusion</h2>
-          <p>
-            In my opinion, the code and the specific implementation
-            details themselves are slowly being abstracted away. As the
-            capabilities of AI continue to explode, how will this continue
-            to change? Will reading the code diff become a relic of the
-            past? Will implementation architecture be abstracted away?
-            Will UX be as well? Will humans just be the creative, idea
-            generators with AI doing the rest?
-          </p>
-          <p>
-            Maybe not, but AI is progressing quickly and only continuing
-            to accelerate. All I feel comfortable speaking to is the
-            present. Even 12 months ago, I couldn't have predicted how
-            things are today, so I can't even imagine what another year
-            will bring. This field isn't the same one people went into a
-            couple of years ago. What will another few years bring?
-          </p>
-          <p>
-            Regardless, it's clear that programming has profoundly changed
-            already, and will continue to evolve as the progress of AI
-            accelerates. As things evolve, what motivates SWEs and
-            soon-to-be ones will have to continue to change as their very
-            field goes through a revolution like nothing we've seen before.
-          </p>
-
-        </div>
-      </article>
     </main>
+
+    <button class="icon-btn icon-btn--stroke theme-corner" id="themeBtn" type="button" aria-label="Toggle theme" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.2A8 8 0 0 1 9.8 4a8 8 0 1 0 10.2 10.2Z"/></svg></button>
     <script src="../script.js"></script>
   </body>
 </html>

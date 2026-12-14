@@ -1,593 +1,477 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="light" class="condensed">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Shaan Chander — Computer Science Student &amp; Software Developer</title>
     <meta
       name="description"
-      content="Shaan Chander's personal website"
+      content="I design and build software with a focus on practical solutions, strong engineering principles, and continuous learning. Experience, projects, skills, and writing."
     />
-    <title>Shaan Chander</title>
+    <link rel="canonical" href="https://shaanchander.ca/" />
+    <meta name="theme-color" content="#fafafa" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0c0c0e" media="(prefers-color-scheme: dark)" />
+
+    <!-- Open Graph / social -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Shaan Chander" />
+    <meta property="og:title" content="Shaan Chander — Computer Science Student &amp; Software Developer" />
+    <meta
+      property="og:description"
+      content="I design and build software with a focus on practical solutions, strong engineering principles, and continuous learning."
+    />
+    <meta property="og:url" content="https://shaanchander.ca/" />
+    <meta property="og:image" content="https://shaanchander.ca/assets/profile.jpg" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Shaan Chander — Computer Science Student &amp; Software Developer" />
+    <meta
+      name="twitter:description"
+      content="I design and build software with a focus on practical solutions, strong engineering principles, and continuous learning."
+    />
+    <meta name="twitter:image" content="https://shaanchander.ca/assets/profile.jpg" />
+
+    <!-- Machine-readable mirrors -->
+    <link rel="alternate" type="text/markdown" href="https://shaanchander.ca/index.md" title="Markdown version for AI agents" />
+    <link rel="sitemap" type="application/xml" href="https://shaanchander.ca/sitemap.xml" />
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@400..700&family=Geist+Mono:wght@400;500&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
+
+    <!-- Apply the stored/OS theme before first paint (no flash) -->
+    <script>
+      (function () {
+        var theme = null;
+        try {
+          var stored = localStorage.getItem("theme");
+          if (stored === "dark" || stored === "light") theme = stored;
+        } catch (e) {}
+        if (!theme) {
+          theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        }
+        document.documentElement.setAttribute("data-theme", theme);
+      })();
+    </script>
+
+    <!-- Structured data for search engines and AI agents -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Shaan Chander",
+        "url": "https://shaanchander.ca/",
+        "image": "https://shaanchander.ca/assets/profile.jpg",
+        "jobTitle": "Software Developer",
+        "description": "Computer Science student at Carleton University building practical software, AI agents, and developer tools.",
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "Carleton University"
+        },
+        "sameAs": [
+          "https://github.com/shaanchander",
+          "https://linkedin.com/in/shaanchander"
+        ]
+      }
+    </script>
   </head>
   <body>
-    <nav class="site-nav" aria-label="Primary navigation">
-      <div class="nav-inner">
-        <div class="nav-links">
-          <a href="index.html" aria-current="page">Profile</a>
-          <div class="nav-section-links">
-            <a href="index.html#education">Education</a>
-            <a href="index.html#experience">Experience</a>
-            <a href="index.html#projects">Projects</a>
-            <a href="index.html#skills">Skills</a>
-            <a href="index.html#find-me">Contact</a>
-          </div>
-          <a href="my-setup.html">My Setup</a>
-          <a class="nav-blog" href="blog.html">Blog</a>
-        </div>
-        <div class="nav-actions">
-          <div class="social-icons" aria-label="Social links">
-            <a
-              class="icon-link"
-              href="https://github.com/shaanchander"
-              aria-label="GitHub"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
-                <path
-                  d="M8 0C3.58 0 0 3.58 0 8a8.01 8.01 0 0 0 5.47 7.59c.4.07.55-.17.55-.38v-1.34c-2.01.44-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52 0-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.58.82-2.13-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.48 7.48 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.55.82 1.26.82 2.13 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"
-                ></path>
-              </svg>
-            </a>
-            <a
-              class="icon-link"
-              href="https://linkedin.com/in/shaanchander"
-              aria-label="LinkedIn"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
-                <path
-                  d="M0 1.15C0 .51.53 0 1.18 0h13.64C15.47 0 16 .51 16 1.15v13.7c0 .64-.53 1.15-1.18 1.15H1.18C.53 16 0 15.49 0 14.85V1.15Zm4.75 13.22V6.17H2.02v8.2h2.73ZM3.39 5.05c.95 0 1.54-.63 1.54-1.42-.02-.8-.6-1.42-1.53-1.42-.93 0-1.54.63-1.54 1.42 0 .79.59 1.42 1.51 1.42h.02Zm5.58 9.32v-4.58c0-.24.02-.47.09-.64.19-.47.62-.95 1.35-.95.95 0 1.34.72 1.34 1.78v4.39h2.73v-4.7c0-2.52-1.34-3.69-3.13-3.69-1.44 0-2.07.8-2.43 1.36h.02V6.17H6.21c.04.76 0 8.2 0 8.2h2.76Z"
-                ></path>
-              </svg>
-            </a>
-          </div>
-
-          <span class="nav-action-divider" aria-hidden="true"></span>
-
-          <button
-            class="theme-toggle"
-            id="theme-toggle"
-            type="button"
-            aria-label="Switch to dark mode"
-            aria-pressed="false"
-          >
-            <svg
-              class="theme-icon theme-moon"
-              viewBox="0 0 24 24"
-              aria-hidden="true"
-              focusable="false"
-            >
-              <path
-                d="M20 14.2A8 8 0 0 1 9.8 4a8 8 0 1 0 10.2 10.2Z"
-              ></path>
-            </svg>
-            <svg
-              class="theme-icon theme-sun"
-              viewBox="0 0 24 24"
-              aria-hidden="true"
-              focusable="false"
-            >
-              <path
-                d="M12 4V2M12 22v-2M4 12H2M22 12h-2M6.3 6.3 4.9 4.9M19.1 19.1l-1.4-1.4M17.7 6.3l1.4-1.4M4.9 19.1l1.4-1.4M12 17a5 5 0 1 0 0-10 5 5 0 0 0 0 10Z"
-              ></path>
-            </svg>
-          </button>
-        </div>
-      </div>
-    </nav>
-
-    <header class="hero section">
-      <div class="hero-content">
-        <div class="hero-copy">
-          <h1>Shaan Chander</h1>
-          <p class="intro">Computer Science Student at Carleton University</p>
-          <p class="intro-detail">
-            I design and build software with a focus on practical solutions, strong engineering principles, and continuous learning.
-          </p>
-
-          <ul class="quick-facts">
-            <li>Ottawa, ON</li>
-            <li>September 2024 - December 2028</li>
-            <li>3.99 GPA</li>
-          </ul>
-        </div>
-
-        <div class="hero-photo-frame">
-          <img
-            class="hero-photo"
-            src="assets/profile.jpg"
-            alt="Portrait of Shaan Chander"
-            width="720"
-            height="720"
-          />
-        </div>
-      </div>
-    </header>
-
     <main>
-      <section class="section" id="education">
-        <div class="section-heading">
-          <h2>Education</h2>
+      <section class="hero wrap">
+        <div class="hero__grid">
+          <div>
+            <h1 class="hero__name">Shaan Chander</h1>
+            <p class="hero__role">Computer Science Student at Carleton University</p>
+            <p class="hero__bio">
+              I design and build software with a focus on practical solutions,
+              strong engineering principles, and continuous learning.
+            </p>
+            <p class="hero__bio">
+              Check out my work and
+              <a class="prose-link" href="https://github.com/search?q=type%3Apr+author%3Ashaanchander&amp;type=pullrequests" target="_blank" rel="noopener noreferrer">open-source contributions</a>
+              on my
+              <a class="prose-link" href="https://github.com/shaanchander" target="_blank" rel="noopener noreferrer">GitHub</a>.
+            </p>
+            <div class="hero__links">
+              <a class="btn btn--outline" href="https://github.com/shaanchander" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8a8.01 8.01 0 0 0 5.47 7.59c.4.07.55-.17.55-.38v-1.34c-2.01.44-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52 0-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.58.82-2.13-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.48 7.48 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.55.82 1.26.82 2.13 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg> GitHub</a>
+              <a class="btn btn--outline" href="https://linkedin.com/in/shaanchander" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M0 1.15C0 .51.53 0 1.18 0h13.64C15.47 0 16 .51 16 1.15v13.7c0 .64-.53 1.15-1.18 1.15H1.18C.53 16 0 15.49 0 14.85V1.15Zm4.75 13.22V6.17H2.02v8.2h2.73ZM3.39 5.05c.95 0 1.54-.63 1.54-1.42-.02-.8-.6-1.42-1.53-1.42-.93 0-1.54.63-1.54 1.42 0 .79.59 1.42 1.51 1.42h.02Zm5.58 9.32v-4.58c0-.24.02-.47.09-.64.19-.47.62-.95 1.35-.95.95 0 1.34.72 1.34 1.78v4.39h2.73v-4.7c0-2.52-1.34-3.69-3.13-3.69-1.44 0-2.07.8-2.43 1.36h.02V6.17H6.21c.04.76 0 8.2 0 8.2h2.76Z"/></svg> LinkedIn</a>
+              <a class="btn btn--default" href="my-setup.html">My setup</a>
+              <a class="btn btn--default" href="blog.html">Blog</a>
+            </div>
+          </div>
+          <div class="hero__avatar">
+            <img src="assets/profile.jpg" alt="Portrait of Shaan Chander" width="720" height="720" />
+          </div>
         </div>
-        <article class="card">
-          <div class="education-header">
+      </section>
+
+      <div class="wrap">
+        <section class="section" id="education">
+          <div class="section__head">
+            <h2 class="section__title">Education</h2>
+          </div>
+          <article class="card">
             <div class="card-header">
-              <h3>Honours Bachelor of Computer Science (Cybersecurity Stream)</h3>
-              <p>Carleton University | Ottawa, ON</p>
-              <p class="date">September 2024 - December 2028</p>
+              <div>
+                <h3 class="card-title">Honours Bachelor of Computer Science (Cybersecurity Stream)</h3>
+                <p class="card-description">Carleton University | Ottawa, ON</p>
+                <p class="role__dates">September 2024 - December 2028</p>
+              </div>
+              <div class="logo-tile logo-tile--light">
+                <img src="assets/carleton.png" alt="Carleton University" width="7589" height="3712" />
+              </div>
             </div>
-            <div class="school-mark">
-              <img
-                class="school-logo"
-                src="assets/carleton.png"
-                alt="Carleton University"
-                width="7589"
-                height="3712"
-              />
+            <div class="card-content">
+              <dl class="edu__facts">
+                <div class="edu__fact">
+                  <dt>GPA</dt>
+                  <dd>3.99</dd>
+                </div>
+                <div class="edu__fact">
+                  <dt>Awards</dt>
+                  <dd>Dean's Honour List, Entrance Scholarship ($12,000), and Bachelor of Computer Science Entrance Award ($1,500)</dd>
+                </div>
+                <div class="edu__fact">
+                  <dt>Relevant Courses</dt>
+                  <dd>Object-Oriented Programming, Abstract Data Structures and Algorithms, Systems Programming, Software Engineering, Discrete Structures II, Databases, Calculus II, Linear Algebra, Statistical Modeling I, Cryptography and Authentication</dd>
+                </div>
+              </dl>
             </div>
+          </article>
+        </section>
+
+        <section class="section" id="experience">
+          <div class="section__head">
+            <h2 class="section__title">Experience</h2>
           </div>
-          <div class="info-rows">
-            <p><span>GPA:</span> 3.99 GPA</p>
-            <p>
-              <span>Awards:</span> Dean's Honour List, Entrance Scholarship ($12,000), and
-              Bachelor of Computer Science Entrance Award ($1,500)
-            </p>
-            <p>
-              <span>Relevant Courses:</span> Object-Oriented Programming,
-              Abstract Data Structures and Algorithms, Systems Programming,
-              Software Engineering, Discrete Structures II, Databases, Calculus
-              II, Linear Algebra, Statistical Modeling I
-            </p>
+          <div class="timeline">
+            <article class="card">
+              <div class="card-header">
+                <div>
+                  <h3 class="card-title">Software Developer Co-op Student</h3>
+                  <p class="card-description">Solace | Kanata, ON</p>
+                  <p class="role__dates">September 2026 - Present</p>
+                </div>
+                <div class="logo-tile">
+                  <img src="assets/solace.png" alt="Solace" width="1800" height="500" />
+                </div>
+              </div>
+              <div class="card-content">
+                <p class="role__summary">
+                  Developing internal tooling to benchmark LLM performance and
+                  automate vulnerability remediation
+                </p>
+                <div class="impact" style="margin-top: 1rem">
+                  <p class="impact__item">
+                    <strong>LLM benchmarking</strong>
+                    by building an internal Harbor benchmark that evaluates models on real-world company tasks
+                  </p>
+                  <p class="impact__item">
+                    <strong>Architected and prototyped</strong> a new (currently unreleased) customer product from scratch
+                  </p>
+                  <p class="impact__item">
+                    <strong>50% faster</strong>
+                    production vulnerability remediation by launching an agentic automation that autonomously fixes vulnerabilities and opens verified pull requests
+                  </p>
+                </div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-header">
+                <div>
+                  <h3 class="card-title">Agentic Automation Intern</h3>
+                  <p class="card-description">Fidus Systems | Kanata, ON</p>
+                  <p class="role__dates">June 2026 - September 2026</p>
+                </div>
+                <div class="logo-tile">
+                  <img class="logo-light" src="assets/fidus-logo.svg" alt="Fidus Systems" width="150" height="42" />
+                  <img class="logo-dark" src="assets/fidus-logo-dark.svg" alt="Fidus Systems" width="177" height="54" />
+                </div>
+              </div>
+              <div class="card-content">
+                <p class="role__summary">
+                  Built and deployed production AI agent systems to automate
+                  business workflows across the company
+                </p>
+                <div class="impact" style="margin-top: 1rem">
+                  <p class="impact__item">
+                    <strong>Standardized AI agent deployment</strong>
+                    by designing a secure, scalable framework for production agents
+                  </p>
+                  <p class="impact__item">
+                    <strong>90%+</strong>
+                    reduction in agent token usage through improved context management, subagent usage, and prompting
+                  </p>
+                  <p class="impact__item">
+                    <strong>Automated business workflows</strong>
+                    by building production AI systems with LangGraph and Claude Code agents
+                  </p>
+                </div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-header">
+                <div>
+                  <h3 class="card-title">Cybersecurity Intern</h3>
+                  <p class="card-description">Fidus Systems | Kanata, ON</p>
+                  <p class="role__dates">May 2025 - August 2025</p>
+                </div>
+                <div class="logo-tile">
+                  <img class="logo-light" src="assets/fidus-logo.svg" alt="Fidus Systems" width="150" height="42" />
+                  <img class="logo-dark" src="assets/fidus-logo-dark.svg" alt="Fidus Systems" width="177" height="54" />
+                </div>
+              </div>
+              <div class="card-content">
+                <p class="role__summary">
+                  Focused on practical cybersecurity improvements across
+                  awareness, detection, and access governance
+                </p>
+                <div class="impact" style="margin-top: 1rem">
+                  <p class="impact__item">
+                    <strong>40%+</strong>
+                    improvement in employee security performance after seven phishing simulation and training campaigns
+                  </p>
+                  <p class="impact__item">
+                    <strong>60%</strong>
+                    faster intrusion detection by deploying and tuning an OpenCanary honeypot
+                  </p>
+                  <p class="impact__item">
+                    <strong>100+</strong>
+                    weekly visitors onboarded through a digital guest access workflow aligned with security policy
+                  </p>
+                </div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-header">
+                <div>
+                  <h3 class="card-title">Co-op Student</h3>
+                  <p class="card-description">Fidus Systems | Kanata, ON</p>
+                  <p class="role__dates">February 2023 - June 2023</p>
+                </div>
+                <div class="logo-tile">
+                  <img class="logo-light" src="assets/fidus-logo.svg" alt="Fidus Systems" width="150" height="42" />
+                  <img class="logo-dark" src="assets/fidus-logo-dark.svg" alt="Fidus Systems" width="177" height="54" />
+                </div>
+              </div>
+              <div class="card-content">
+                <p class="role__summary">
+                  Supported critical infrastructure reliability and operations
+                  workflows for internal IT teams
+                </p>
+                <div class="impact" style="margin-top: 1rem">
+                  <p class="impact__item">
+                    <strong>99.9%</strong>
+                    server uptime supported through centralized monitoring and instant downtime alerting
+                  </p>
+                  <p class="impact__item">
+                    <strong>90%+</strong>
+                    reduction in laptop provisioning time using WDS and MDT imaging pipelines
+                  </p>
+                  <p class="impact__item">
+                    <strong>Simplified server administration</strong>
+                    by implementing network-based server control through deployment of an IP KVM
+                  </p>
+                </div>
+              </div>
+            </article>
           </div>
-        </article>
-      </section>
+        </section>
 
-      <section class="section" id="experience">
-        <div class="section-heading">
-          <h2>Experience</h2>
-        </div>
-        <div class="timeline">
-          <article class="card">
-            <div class="experience-header">
-              <div class="card-header">
-                <h3>Software Developer Co-op Student</h3>
-                <p>Solace | Kanata, ON</p>
-                <p class="date">September 2026 - Present</p>
+        <section class="section" id="projects">
+          <div class="section__head">
+            <h2 class="section__title">Projects</h2>
+          </div>
+          <div class="projects">
+            <article class="card project">
+              <div>
+                <h3 class="card-title">University Course Search MCP Server</h3>
+                <p class="project__stack">Python, FastMCP, MCP</p>
               </div>
-              <div class="company-mark company-mark-solace">
-                <img
-                  class="company-logo company-logo-solace"
-                  src="assets/solace.png"
-                  alt="Solace"
-                  width="1800"
-                  height="500"
-                />
+              <p class="project__copy">
+                MCP server allowing LLM querying of Carleton University course data and degree requirements with professor lookup via RateMyProfessors
+              </p>
+              <div class="project__links">
+                <a class="btn btn--outline" href="https://github.com/shaanchander/Carleton-Courses-MCP" target="_blank" rel="noopener noreferrer">
+                  <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8a8.01 8.01 0 0 0 5.47 7.59c.4.07.55-.17.55-.38v-1.34c-2.01.44-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52 0-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.58.82-2.13-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.48 7.48 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.55.82 1.26.82 2.13 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+                  GitHub
+                </a>
               </div>
-            </div>
-            <p class="role-summary">
-              Developing internal tooling to benchmark LLM performance and
-              automate vulnerability remediation
-            </p>
-            <div class="impact-grid">
-              <p>
-                <span>LLM benchmarking</span> by building an internal Harbor
-                benchmark that evaluates models on real-world company tasks
-              </p>
-              <p>
-                <span>Cost-effective model selection</span> by measuring
-                task-completion accuracy and costs to identify
-                performance-cost trade-offs
-              </p>
-              <p>
-                <span>50% faster</span> production vulnerability remediation
-                by launching an agentic automation that autonomously fixes
-                vulnerabilities and opens verified pull requests
-              </p>
-            </div>
-          </article>
+            </article>
 
-          <article class="card">
-            <div class="experience-header">
-              <div class="card-header">
-                <h3>Agentic Automation Intern</h3>
-                <p>Fidus Systems | Kanata, ON</p>
-                <p class="date">June 2026 - September 2026</p>
+            <article class="card project">
+              <div>
+                <h3 class="card-title">Handwritten Digit Classifier</h3>
+                <p class="project__stack">Python, PyTorch, JavaScript, HTML/CSS</p>
               </div>
-              <div class="company-mark company-mark-fidus">
-                <img
-                  class="company-logo company-logo-fidus-light"
-                  src="assets/fidus-logo.svg"
-                  alt="Fidus Systems"
-                  width="150"
-                  height="42"
-                />
-                <img
-                  class="company-logo company-logo-fidus-dark"
-                  src="assets/fidus-logo-dark.svg"
-                  alt="Fidus Systems"
-                  width="177"
-                  height="54"
-                />
+              <p class="project__copy">
+                Handwritten-digit classifier implemented in PyTorch (CNN and FCNN) with 99% accuracy.
+              </p>
+              <div class="project__links">
+                <a class="btn btn--default" href="https://digits.shaanchander.ca" target="_blank" rel="noopener noreferrer">Live demo</a>
+                <a class="btn btn--outline" href="https://github.com/shaanchander/Handwritten-Digit-Classifier" target="_blank" rel="noopener noreferrer">
+                  <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8a8.01 8.01 0 0 0 5.47 7.59c.4.07.55-.17.55-.38v-1.34c-2.01.44-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52 0-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.58.82-2.13-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.48 7.48 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.55.82 1.26.82 2.13 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+                  GitHub
+                </a>
               </div>
-            </div>
-            <p class="role-summary">
-              Built and deployed production AI agent systems to automate
-              business workflows across the company
-            </p>
-            <div class="impact-grid">
-              <p>
-                <span>Standardized AI agent deployment</span> by designing a
-                secure, scalable framework for production agents
-              </p>
-              <p>
-                <span>90%+</span> reduction in agent token usage through
-                improved context management, subagent usage, and prompting
-              </p>
-              <p>
-                <span>Automated business workflows</span> by building production
-                AI systems with LangGraph and Claude Code agents
-              </p>
-            </div>
-          </article>
+            </article>
 
-          <article class="card">
-            <div class="experience-header">
-              <div class="card-header">
-                <h3>Cybersecurity Intern</h3>
-                <p>Fidus Systems | Kanata, ON</p>
-                <p class="date">May 2025 - August 2025</p>
+            <article class="card project">
+              <div>
+                <h3 class="card-title">Motorized Blinds REST API</h3>
+                <p class="project__stack">Go, REST APIs, Docker</p>
               </div>
-              <div class="company-mark company-mark-fidus">
-                <img
-                  class="company-logo company-logo-fidus-light"
-                  src="assets/fidus-logo.svg"
-                  alt="Fidus Systems"
-                  width="150"
-                  height="42"
-                />
-                <img
-                  class="company-logo company-logo-fidus-dark"
-                  src="assets/fidus-logo-dark.svg"
-                  alt="Fidus Systems"
-                  width="177"
-                  height="54"
-                />
+              <p class="project__copy">
+                REST API for programmatic motorized blind control that translates shade position, tilt, and velocity requests into proprietary hex protocol packets and relays them to the device hub
+              </p>
+              <div class="project__links">
+                <a class="btn btn--outline" href="https://github.com/shaanchander/Hunter-Douglas-Powerview-3-REST-API" target="_blank" rel="noopener noreferrer">
+                  <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8a8.01 8.01 0 0 0 5.47 7.59c.4.07.55-.17.55-.38v-1.34c-2.01.44-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52 0-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.58.82-2.13-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.48 7.48 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.55.82 1.26.82 2.13 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+                  GitHub
+                </a>
               </div>
-            </div>
-            <p class="role-summary">
-              Focused on practical cybersecurity improvements across awareness,
-              detection, and access governance
-            </p>
-            <div class="impact-grid">
-              <p>
-                <span>40%+</span> improvement in employee security performance
-                after seven phishing simulation and training campaigns
-              </p>
-              <p>
-                <span>60%</span> faster intrusion detection by deploying and
-                tuning an OpenCanary honeypot
-              </p>
-              <p>
-                <span>100+</span> weekly visitors onboarded through a digital
-                guest access workflow aligned with security policy
-              </p>
-            </div>
-          </article>
+            </article>
 
-          <article class="card">
-            <div class="experience-header">
-              <div class="card-header">
-                <h3>Co-op Student</h3>
-                <p>Fidus Systems | Kanata, ON</p>
-                <p class="date">February 2023 - June 2023</p>
-              </div>
-              <div class="company-mark company-mark-fidus">
-                <img
-                  class="company-logo company-logo-fidus-light"
-                  src="assets/fidus-logo.svg"
-                  alt="Fidus Systems"
-                  width="150"
-                  height="42"
-                />
-                <img
-                  class="company-logo company-logo-fidus-dark"
-                  src="assets/fidus-logo-dark.svg"
-                  alt="Fidus Systems"
-                  width="177"
-                  height="54"
-                />
-              </div>
-            </div>
-            <p class="role-summary">
-              Supported critical infrastructure reliability and operations workflows for
-              internal IT teams
-            </p>
-            <div class="impact-grid">
-              <p>
-                <span>99.9%</span> server uptime supported through centralized
-                monitoring and instant downtime alerting
-              </p>
-              <p>
-                <span>90%+</span> reduction in laptop provisioning time using
-                WDS and MDT imaging pipelines
-              </p>
-              <p>
-                <span>Simplified server administration</span> by implementing
-                network-based server control through deployment of an IP KVM
-                system
-              </p>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section class="section" id="projects">
-        <div class="section-heading">
-          <h2>Projects</h2>
-        </div>
-        <div class="project-grid"><article class="card">
-            <div class="project-heading">
-              <h3>University Course Search MCP Server</h3>
-            </div>
-            <p class="stack">Python, FastMCP, MCP</p>
-            <p class="project-copy">
-              MCP server allowing LLM querying of Carleton University course data and degree requirements with professor lookup via RateMyProfessors (RMP)
-            </p>
-            <div class="project-links" aria-label="Project links">
-              <a
-                class="project-github-link"
-                href="https://github.com/shaanchander/Carleton-Courses-MCP"
-                aria-label="University Course Search MCP Server source code on GitHub"
-                title="GitHub repository"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
-                  <path
-                    d="M8 0C3.58 0 0 3.58 0 8a8.01 8.01 0 0 0 5.47 7.59c.4.07.55-.17.55-.38v-1.34c-2.01.44-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52 0-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.58.82-2.13-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.48 7.48 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.55.82 1.26.82 2.13 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"
-                  ></path>
-                </svg>
-                <span class="project-link-label">GitHub</span>
-              </a>
-            </div>
-          </article>
-
-          <article class="card">
-            <div class="project-heading">
-              <h3>Handwritten Digit Classifier</h3>
-            </div>
-            <p class="stack">Python, PyTorch, JavaScript, HTML/CSS</p>
-            <p class="project-copy">
-              Handwritten-digit classifier implemented in PyTorch (CNN and FCNN) with 99% accuracy. Includes a web demo that loads the ONNX models and runs client-side digit recognition in the user's browser
-            </p>
-            <div class="project-links" aria-label="Project links">
-              <a
-                class="project-github-link"
-                href="https://github.com/shaanchander/Handwritten-Digit-Classifier"
-                aria-label="Source code on GitHub"
-                title="GitHub repository"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
-                  <path
-                    d="M8 0C3.58 0 0 3.58 0 8a8.01 8.01 0 0 0 5.47 7.59c.4.07.55-.17.55-.38v-1.34c-2.01.44-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52 0-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.58.82-2.13-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.48 7.48 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.55.82 1.26.82 2.13 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"
-                  ></path>
-                </svg>
-                <span class="project-link-label">GitHub</span>
-              </a>
-              <a
-                class="project-demo-link"
-                href="https://digits.shaanchander.ca"
-                target="_blank"
-                rel="noopener noreferrer"
-                >Live Demo</a
-              >
-            </div>
-          </article>
-
-          <article class="card">
-            <div class="project-heading">
-              <h3>Motorized Blinds REST API</h3>
-            </div>
-            <p class="stack">Go, REST APIs, Docker</p>
-            <p class="project-copy">
-              REST API for programmatic motorized blind control that translates
-              shade position, tilt, and velocity requests into proprietary hex
-              protocol packets and relays them to the device hub
-            </p>
-            <div class="project-links" aria-label="Project links">
-              <a
-                class="project-github-link"
-                href="https://github.com/shaanchander/Hunter-Douglas-Powerview-3-REST-API"
-                aria-label="Motorized Blinds REST API source code on GitHub"
-                title="GitHub repository"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
-                  <path
-                    d="M8 0C3.58 0 0 3.58 0 8a8.01 8.01 0 0 0 5.47 7.59c.4.07.55-.17.55-.38v-1.34c-2.01.44-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52 0-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.58.82-2.13-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.48 7.48 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.55.82 1.26.82 2.13 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"
-                  ></path>
-                </svg>
-                <span class="project-link-label">GitHub</span>
-              </a>
-            </div>
-          </article>
-
-          <article class="card">
-            <h3>
-              <span class="project-title-note" tabindex="0"
-                >Media DRM Security Analysis
-                <span class="nolink-badge" aria-hidden="true">
-                  <svg viewBox="0 0 16 16" focusable="false">
-                    <path d="M6.2 4.2 4.4 6a2.5 2.5 0 0 0 0 3.5 2.5 2.5 0 0 0 3.5 0l1.8-1.8"></path>
-                    <path d="M9.8 11.8 11.6 10a2.5 2.5 0 0 0 0-3.5 2.5 2.5 0 0 0-3.5 0L6.3 8.3"></path>
-                    <path d="M2 14 14 2"></path>
-                  </svg>
+            <article class="card project">
+              <div>
+                <span class="tip" tabindex="0">
+                  <h3 class="card-title">Media DRM Security Analysis</h3>
+                  <span class="tip__body" role="tooltip">
+                    This project isn't public, but I'd love to talk about it privately.
+                  </span>
                 </span>
-                <span class="title-tooltip"
-                  >This project isn't public, but I'd love to talk about it
-                  privately.</span
-                ></span
-              >
-            </h3>
-            <p class="stack">Cryptography, Network Sniffing, Python</p>
-            <p class="project-copy">
-              Security research project on DRM-protected OTT applications that
-              used Frida, encrypted traffic analysis, and custom Python tooling
-              to examine key exchange behavior and validate weaknesses in
-              authentication and content-protection flows
-            </p>
-          </article>
+                <p class="project__stack">Cryptography, Network Sniffing, Python</p>
+              </div>
+              <p class="project__copy">
+                Security research project on DRM-protected OTT applications that used Frida, encrypted traffic analysis, and custom Python tooling to examine key exchange behavior and validate weaknesses in authentication and content-protection flows
+              </p>
+              <div class="project__links">
+                <span class="badge badge--outline">Private</span>
+              </div>
+            </article>
 
-          <article class="card">
-            <div class="project-heading">
-              <h3>NHL Insider Tracker</h3>
-            </div>
-            <p class="stack">Python, REST APIs, Webhooks, YAML, Regex, Cron</p>
-            <p class="project-copy">
-              Real-time automation tool that monitors NHL insider updates and sends structured
-              alerts through Discord webhooks for up-to-the-minute trade,
-              injury, and league news
-            </p>
-            <div class="project-links" aria-label="Project links">
-              <a
-                class="project-github-link"
-                href="https://github.com/shaanchander/NHL-Insider-Tracker"
-                aria-label="NHL Insider Tracker source code on GitHub"
-                title="GitHub repository"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
-                  <path
-                    d="M8 0C3.58 0 0 3.58 0 8a8.01 8.01 0 0 0 5.47 7.59c.4.07.55-.17.55-.38v-1.34c-2.01.44-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52 0-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.58.82-2.13-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.48 7.48 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.55.82 1.26.82 2.13 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"
-                  ></path>
-                </svg>
-                <span class="project-link-label">GitHub</span>
-              </a>
-            </div>
-          </article>
+            <article class="card project">
+              <div>
+                <h3 class="card-title">NHL Insider Tracker</h3>
+                <p class="project__stack">Python, REST APIs, Webhooks, YAML, Regex, Cron</p>
+              </div>
+              <p class="project__copy">
+                Real-time automation tool that monitors NHL insider updates and sends structured alerts through Discord webhooks for up-to-the-minute trade, injury, and league news
+              </p>
+              <div class="project__links">
+                <a class="btn btn--outline" href="https://github.com/shaanchander/NHL-Insider-Tracker" target="_blank" rel="noopener noreferrer">
+                  <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8a8.01 8.01 0 0 0 5.47 7.59c.4.07.55-.17.55-.38v-1.34c-2.01.44-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52 0-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.58.82-2.13-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.48 7.48 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.55.82 1.26.82 2.13 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+                  GitHub
+                </a>
+              </div>
+            </article>
 
-          <article class="card">
-            <h3>
-              <span class="project-title-note" tabindex="0"
-                >Ottawa Rec Booking
-                <span class="nolink-badge" aria-hidden="true">
-                  <svg viewBox="0 0 16 16" focusable="false">
-                    <path d="M6.2 4.2 4.4 6a2.5 2.5 0 0 0 0 3.5 2.5 2.5 0 0 0 3.5 0l1.8-1.8"></path>
-                    <path d="M9.8 11.8 11.6 10a2.5 2.5 0 0 0 0-3.5 2.5 2.5 0 0 0-3.5 0L6.3 8.3"></path>
-                    <path d="M2 14 14 2"></path>
-                  </svg>
+            <article class="card project">
+              <div>
+                <span class="tip" tabindex="0">
+                  <h3 class="card-title">Ottawa Rec Booking</h3>
+                  <span class="tip__body" role="tooltip">
+                    This project isn't public, but I'd love to chat about it privately.
+                  </span>
                 </span>
-                <span class="title-tooltip"
-                  >This project isn't public, but I'd love to chat about it
-                  privately.</span
-                ></span
-              >
-            </h3>
-            <p class="stack">Python, Selenium, REST APIs</p>
-            <p class="project-copy">
-              Python automation tool to automatically register users for selected City of
-              Ottawa recreation activities by navigating
-              the registration site with Selenium, submitting user-provided
-              parameters, retrieving the email 2FA code, and confirming
-              enrollment
+                <p class="project__stack">Python, Selenium, REST APIs</p>
+              </div>
+              <p class="project__copy">
+                Python automation tool to automatically register users for selected City of Ottawa recreation activities
+              </p>
+              <div class="project__links">
+                <span class="badge badge--outline">Private</span>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="section" id="skills">
+          <div class="section__head">
+            <h2 class="section__title">Skills</h2>
+          </div>
+          <article class="card">
+            <div class="card-content skills">
+              <div class="skills__group">
+                <h3 class="skills__label">Languages</h3>
+                <div class="skills__list">
+                  <span class="badge">Python</span>
+                  <span class="badge">C</span>
+                  <span class="badge">C++</span>
+                  <span class="badge">Java</span>
+                  <span class="badge">JavaScript</span>
+                  <span class="badge">Go</span>
+                  <span class="badge">SQL (SQLite)</span>
+                  <span class="badge">Shell</span>
+                </div>
+              </div>
+              <div class="skills__group">
+                <h3 class="skills__label">Developer Tools</h3>
+                <div class="skills__list">
+                  <span class="badge">Git</span>
+                  <span class="badge">Linux</span>
+                  <span class="badge">AWS (Bedrock, EC2, Lambda, S3)</span>
+                  <span class="badge">Playwright</span>
+                  <span class="badge">Docker</span>
+                  <span class="badge">REST APIs</span>
+                  <span class="badge">MCP</span>
+                  <span class="badge">OAuth</span>
+                  <span class="badge">JWT</span>
+                  <span class="badge">OpenStack</span>
+                </div>
+              </div>
+              <div class="skills__group">
+                <h3 class="skills__label">AI Tools</h3>
+                <div class="skills__list">
+                  <span class="badge">Claude Code</span>
+                  <span class="badge">GitHub Copilot</span>
+                  <span class="badge">Codex</span>
+                  <span class="badge">OpenCode</span>
+                  <span class="badge">OpenAI-compatible APIs</span>
+                  <span class="badge">llama-cpp</span>
+                  <span class="badge">vLLM</span>
+                  <span class="badge">Harbor</span>
+                </div>
+              </div>
+              <div class="skills__group">
+                <h3 class="skills__label">Libraries and Frameworks</h3>
+                <div class="skills__list">
+                  <span class="badge">Flask</span>
+                  <span class="badge">PyTorch</span>
+                  <span class="badge">Selenium</span>
+                  <span class="badge">pytest</span>
+                  <span class="badge">FastAPI</span>
+                  <span class="badge">JUnit</span>
+                  <span class="badge">Node.js</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </section>
+
+        <section class="section" id="contact">
+          <div class="section__head">
+            <h2 class="section__title">Get in Touch</h2>
+          </div>
+          <article class="card contact">
+            <p class="contact__copy">
+              If you want to contact me, feel free to message me on LinkedIn.
             </p>
-          </article></div>
-      </section>
-
-      <section class="section" id="skills">
-        <div class="section-heading">
-          <h2>Skills</h2>
-        </div>
-        <article class="card skills-card">
-          <div class="skills-group">
-            <h3>Languages</h3>
-            <div class="skills-chips" role="list" aria-label="Languages">
-              <span class="skill-chip" role="listitem">Python</span>
-              <span class="skill-chip" role="listitem">C</span>
-              <span class="skill-chip" role="listitem">C++</span>
-              <span class="skill-chip" role="listitem">Java</span>
-              <span class="skill-chip" role="listitem">JavaScript</span>
-              <span class="skill-chip" role="listitem">Go</span>
-              <span class="skill-chip" role="listitem">SQL (SQLite)</span>
-            </div>
-          </div>
-          <div class="skills-group">
-            <h3>Developer Tools</h3>
-            <div class="skills-chips" role="list" aria-label="Developer tools">
-              <span class="skill-chip" role="listitem">Git</span>
-              <span class="skill-chip" role="listitem">Linux</span>
-              <span class="skill-chip" role="listitem">AWS (Bedrock, EC2, Lambda, S3)</span>
-              <span class="skill-chip" role="listitem">Playwright</span>
-              <span class="skill-chip" role="listitem">Claude Code</span>
-              <span class="skill-chip" role="listitem">Docker</span>
-              <span class="skill-chip" role="listitem">REST APIs</span>
-              <span class="skill-chip" role="listitem">MCP</span>
-              <span class="skill-chip" role="listitem">OpenStack</span>
-            </div>
-          </div>
-          <div class="skills-group">
-            <h3>Libraries and Frameworks</h3>
-            <div class="skills-chips" role="list" aria-label="Libraries and frameworks">
-              <span class="skill-chip" role="listitem">Flask</span>
-              <span class="skill-chip" role="listitem">PyTorch</span>
-              <span class="skill-chip" role="listitem">Selenium</span>
-              <span class="skill-chip" role="listitem">JUnit</span>
-              <span class="skill-chip" role="listitem">Bootstrap</span>
-            </div>
-          </div>
-        </article>
-      </section>
-
-      <section class="section" id="find-me">
-        <div class="section-heading">
-          <h2>Get in Touch</h2>
-        </div>
-        <article class="card find-me-card">
-          <p class="find-me-copy">
-            If you want to contact me, feel free to message me on LinkedIn.
-          </p>
-          <div class="social-icons" aria-label="Where to find me links">
-            <a
-              class="icon-link"
-              href="https://linkedin.com/in/shaanchander"
-              aria-label="LinkedIn"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
-                <path
-                  d="M0 1.15C0 .51.53 0 1.18 0h13.64C15.47 0 16 .51 16 1.15v13.7c0 .64-.53 1.15-1.18 1.15H1.18C.53 16 0 15.49 0 14.85V1.15Zm4.75 13.22V6.17H2.02v8.2h2.73ZM3.39 5.05c.95 0 1.54-.63 1.54-1.42-.02-.8-.6-1.42-1.53-1.42-.93 0-1.54.63-1.54 1.42 0 .79.59 1.42 1.51 1.42h.02Zm5.58 9.32v-4.58c0-.24.02-.47.09-.64.19-.47.62-.95 1.35-.95.95 0 1.34.72 1.34 1.78v4.39h2.73v-4.7c0-2.52-1.34-3.69-3.13-3.69-1.44 0-2.07.8-2.43 1.36h.02V6.17H6.21c.04.76 0 8.2 0 8.2h2.76Z"
-                ></path>
-              </svg>
+            <a class="icon-btn" href="https://linkedin.com/in/shaanchander" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M0 1.15C0 .51.53 0 1.18 0h13.64C15.47 0 16 .51 16 1.15v13.7c0 .64-.53 1.15-1.18 1.15H1.18C.53 16 0 15.49 0 14.85V1.15Zm4.75 13.22V6.17H2.02v8.2h2.73ZM3.39 5.05c.95 0 1.54-.63 1.54-1.42-.02-.8-.6-1.42-1.53-1.42-.93 0-1.54.63-1.54 1.42 0 .79.59 1.42 1.51 1.42h.02Zm5.58 9.32v-4.58c0-.24.02-.47.09-.64.19-.47.62-.95 1.35-.95.95 0 1.34.72 1.34 1.78v4.39h2.73v-4.7c0-2.52-1.34-3.69-3.13-3.69-1.44 0-2.07.8-2.43 1.36h.02V6.17H6.21c.04.76 0 8.2 0 8.2h2.76Z"/></svg>
             </a>
-          </div>
-        </article>
-      </section>
+          </article>
+        </section>
+      </div>
     </main>
 
+    <button class="icon-btn icon-btn--stroke theme-corner" id="themeBtn" type="button" aria-label="Toggle theme" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.2A8 8 0 0 1 9.8 4a8 8 0 1 0 10.2 10.2Z"/></svg></button>
     <script src="script.js"></script>
   </body>
 </html>
