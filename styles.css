@@ -1017,16 +1017,25 @@ html.condensed .contact {
     flex-direction: column;
   }
 
+  /* the html.condensed selectors match the condensed-layout overrides
+     above so these phone rules actually win the cascade */
+  html.condensed .projects,
   .projects {
     grid-template-columns: 1fr;
   }
 
+  html.condensed .skills__group,
   .skills__group {
     grid-template-columns: minmax(0, 1fr);
     gap: 0.5rem;
   }
 
   .edu__fact {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.125rem;
+  }
+
+  .spec-row {
     grid-template-columns: minmax(0, 1fr);
     gap: 0.125rem;
   }
