@@ -1,6 +1,6 @@
 # Blog - Shaan Chander
 
-> Nothing fancy, just whatever's on my mind. Writing on software engineering, AI, and a career in tech.
+> Nothing fancy, just whatever's on my mind.
 
 Plain-markdown mirror of <https://shaanchander.ca/blog> for AI agents and other machines.
 
