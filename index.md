@@ -60,13 +60,12 @@ Supported critical infrastructure reliability and operations workflows for inter
 
 ## Projects
 
-- **Job Aggregation Dashboard** (Python, Flask, SQLite, REST APIs; private) - aggregated 94,000+ job postings from 23+ hiring platforms and 2000+ companies into an easy-to-use dashboard; cut manual job filtering time by 90% for 30+ weekly users by classifying postings into internship, new-grad, and tech/non-tech buckets at fetch time and pre-sorting results for easy access to every relevant role
+- **Job Aggregation Dashboard** (Python, Flask, SQLite, REST APIs) - aggregated 94,000+ job postings from 23+ hiring platforms and 2000+ companies into an easy-to-use dashboard; cut manual job filtering time by 90% for 30+ weekly users by classifying postings into internship, new-grad, and tech/non-tech buckets at fetch time and pre-sorting results for easy access to every relevant role. Site: <https://jobs.shaanchander.ca/>
 - **University Course Search MCP Server** (Python, OAuth, FastMCP, MCP, GraphQL) - MCP server unifying 4+ data sources so students can evaluate course offerings against degree requirements and timetable conflicts with AI, cutting timetable generation time by 80%+, with professor lookup via RateMyProfessors. <https://github.com/shaanchander/Carleton-Courses-MCP>
 - **Handwritten Digit Classifier** (Python, PyTorch, JavaScript, HTML/CSS) - handwritten-digit classifier implemented in PyTorch (CNN and FCNN) with 99% accuracy; web demo loads the ONNX models and runs digit recognition client-side. Demo: <https://digits.shaanchander.ca> - Code: <https://github.com/shaanchander/Handwritten-Digit-Classifier>
 - **Motorized Blinds REST API** (Go, REST APIs, Docker) - REST API for programmatic motorized blind control that translates shade position, tilt, and velocity requests into proprietary hex protocol packets and relays them to the device hub. <https://github.com/shaanchander/Hunter-Douglas-Powerview-3-REST-API>
 - **Media DRM Security Analysis** (Cryptography, Network Sniffing, Python; private) - security research project on DRM-protected OTT applications using Frida, encrypted traffic analysis, and custom Python tooling to examine key exchange behavior and validate weaknesses in authentication and content-protection flows
 - **NHL Insider Tracker** (Python, REST APIs, Webhooks, YAML, Regex, Cron) - real-time automation tool that monitors NHL insider updates and sends structured alerts through Discord webhooks. <https://github.com/shaanchander/NHL-Insider-Tracker>
-- **Ottawa Rec Booking** (Python, Selenium, REST APIs; private) - automation tool that registers users for selected City of Ottawa recreation activities
 
 ## Skills
 
