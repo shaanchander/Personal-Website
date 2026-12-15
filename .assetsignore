@@ -6,5 +6,5 @@
 .gitignore
 .wrangler
 /wrangler.jsonc
+blog/template.html
 node_modules
-mockups
