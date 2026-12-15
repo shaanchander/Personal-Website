@@ -24,7 +24,7 @@ September 2026 - Present
 
 Developing internal tooling to benchmark LLM performance and automate vulnerability remediation.
 
-- **LLM benchmarking** by building an internal Harbor benchmark that evaluates models on real-world company tasks
+- **LLM benchmarking** by building an internal Harbor benchmark that evaluates models on real-world company tasks, measuring task-completion accuracy and costs to identify performance-cost trade-offs and guide cost-effective model selection
 - **Architected and prototyped** a new (currently unreleased) customer product from scratch
 - **50% faster** production vulnerability remediation by launching an agentic automation that autonomously fixes vulnerabilities and opens verified pull requests
 
@@ -34,9 +34,9 @@ June 2026 - September 2026
 
 Built and deployed production AI agent systems to automate business workflows across the company.
 
-- **Standardized AI agent deployment** by designing a secure, scalable framework for production agents
-- **90%+** reduction in agent token usage through improved context management, subagent usage, and prompting
-- **Automated business workflows** by building production AI systems with LangGraph and Claude Code agents
+- **Accelerated AI agent rollout by 70%** by engineering a modular framework that standardized reusable agent components, execution environments, runtime configurations, and provisioning workflows across deployments
+- **Cut agent iteration time by 90%** by building a self-service change-promotion pipeline enabling business users to test and deploy agent updates with LLM-based reviews and automated tests to ensure safe production releases
+- **Improved AI adoption and productivity for 100+ employees** by leading weekly company-wide training on effective use of generative AI, prompt engineering, and practical techniques for improving day-to-day productivity
 
 ### Cybersecurity Intern - Fidus Systems, Kanata, ON
 
@@ -60,7 +60,8 @@ Supported critical infrastructure reliability and operations workflows for inter
 
 ## Projects
 
-- **University Course Search MCP Server** (Python, FastMCP, MCP) - MCP server allowing LLM querying of Carleton University course data and degree requirements, with professor lookup via RateMyProfessors. <https://github.com/shaanchander/Carleton-Courses-MCP>
+- **Job Aggregation Dashboard** (Python, Flask, SQLite, REST APIs; private) - aggregated 94,000+ job postings from 23+ hiring platforms and 2000+ companies into an easy-to-use dashboard; cut manual job filtering time by 90% for 30+ weekly users by classifying postings into internship, new-grad, and tech/non-tech buckets at fetch time and pre-sorting results for easy access to every relevant role
+- **University Course Search MCP Server** (Python, OAuth, FastMCP, MCP, GraphQL) - MCP server unifying 4+ data sources so students can evaluate course offerings against degree requirements and timetable conflicts with AI, cutting timetable generation time by 80%+, with professor lookup via RateMyProfessors. <https://github.com/shaanchander/Carleton-Courses-MCP>
 - **Handwritten Digit Classifier** (Python, PyTorch, JavaScript, HTML/CSS) - handwritten-digit classifier implemented in PyTorch (CNN and FCNN) with 99% accuracy; web demo loads the ONNX models and runs digit recognition client-side. Demo: <https://digits.shaanchander.ca> - Code: <https://github.com/shaanchander/Handwritten-Digit-Classifier>
 - **Motorized Blinds REST API** (Go, REST APIs, Docker) - REST API for programmatic motorized blind control that translates shade position, tilt, and velocity requests into proprietary hex protocol packets and relays them to the device hub. <https://github.com/shaanchander/Hunter-Douglas-Powerview-3-REST-API>
 - **Media DRM Security Analysis** (Cryptography, Network Sniffing, Python; private) - security research project on DRM-protected OTT applications using Frida, encrypted traffic analysis, and custom Python tooling to examine key exchange behavior and validate weaknesses in authentication and content-protection flows
@@ -70,7 +71,7 @@ Supported critical infrastructure reliability and operations workflows for inter
 ## Skills
 
 - **Languages:** Python, C, C++, Java, JavaScript, Go, SQL (SQLite), Shell
-- **Developer Tools:** Git, Linux, AWS (Bedrock, EC2, Lambda, S3), Playwright, Docker, REST APIs, MCP, OAuth, JWT, OpenStack
+- **Developer Tools:** Git, Linux, AWS, Playwright, Docker, REST APIs, MCP, OAuth, JWT, OpenStack
 - **AI Tools:** Claude Code, GitHub Copilot, Codex, OpenCode, OpenAI-compatible APIs, llama-cpp, vLLM, Harbor
 - **Libraries and Frameworks:** Flask, PyTorch, Selenium, pytest, FastAPI, JUnit, Node.js
 
